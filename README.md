@@ -1,12 +1,12 @@
 <div align="center">
-  <a href="https://rizfie.github.io/portfolio/">
+  <a href="https://rizfie.me">
     <img src="./banner.svg" alt="Mohamad Hariz Rafie — AI & Machine Learning Engineer | Explore Portfolio" width="100%" />
   </a>
 
   <br />
   <br />
 
-  <a href="https://rizfie.github.io/portfolio/">
+  <a href="https://rizfie.me">
     <img src="https://img.shields.io/badge/VISIT_INTERACTIVE_PORTFOLIO-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Interactive Portfolio" />
   </a>
   <a href="https://huggingface.co/RizFie">
