@@ -27,7 +27,7 @@
 >
 > - **Degree:** B.Sc. (Hons.) Intelligent Systems Engineering, UiTM Kedah — **CGPA 3.86 / 4.00** *(Continuous Dean's List)*
 > - **Prior Qualification:** Diploma in Computer Science, UiTM Raub — **CGPA 3.74 / 4.00** *(Vice Chancellor's Awardee)*
-> - **Best Starting Point:** Visit **[rizfie.github.io/portfolio](https://rizfie.github.io/portfolio/)** for interactive project previews, system architecture breakdowns, verified benchmarks, and direct recruiter contact.
+> - **Best Starting Point:** Visit **[rizfie.me](https://rizfie.me)** for interactive project previews, system architecture breakdowns, verified benchmarks, and direct recruiter contact.
 
 ---
 
